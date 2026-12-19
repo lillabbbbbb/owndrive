@@ -6,7 +6,11 @@
     "target": "esnext",
     "strict": true,
     "typeRoots": ["./node_modules/@types", "./src/types"],
-    "skipLibCheck": true
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true
   },
   "include": ["src/**/*", "scripts/**/*", "src/types/**/*"]
 }
